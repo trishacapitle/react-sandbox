@@ -15,9 +15,9 @@ All share the same dependencies for easier maintenance.
 
 2. **Install dependencies**
 
-```bash
-npm install
-```
+    ```bash
+    npm install
+    ```
 
 3. **Run the application**
 
@@ -56,12 +56,12 @@ src/
 
 ## 📜 Mini Projects List
 
-```plaintext
+
 | Project Name | Route          | Description       |
 | ------------ | -------------- | ----------------- |
 | Project One  | `/project-one` | Short description |
 | Project Two  | `/project-two` | Short description |
-```
+
 
 _(Update this table as you add more projects)_
 
